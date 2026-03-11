@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Future Science Hub</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+
+body{
+font-family: "Segoe UI", Arial, sans-serif;
+margin:0;
+background:linear-gradient(135deg,#e8f6ff,#ffffff);
+color:#333;
+}
+
+header{
+background:#0a3d62;
+color:white;
+padding:30px;
+text-align:center;
+}
+
+header h1{
+margin:0;
+font-size:2.5em;
+}
+
+nav{
+background:#1e5f8a;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+text-decoration:underline;
+}
+
+.section{
+padding:40px;
+max-width:1100px;
+margin:auto;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card h3{
+color:#0a3d62;
+}
+
+.game{
+background:#f0f8ff;
+padding:30px;
+border-radius:12px;
+text-align:center;
+}
+
+button{
+padding:10px 20px;
+background:#0a3d62;
+color:white;
+border:none;
+border-radius:6px;
+cursor:pointer;
+}
+
+button:hover{
+background:#06304d;
+}
+
+footer{
+background:#0a3d62;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+.logo{
+font-size:2em;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">🧬 Future Science Hub</div>
+<p>Dentistry • Biochemistry • Medicine • GCSE & A-Level Science</p>
+</header>
+
+<nav>
+<a href="#research">Research</a>
+<a href="#gcse">GCSE Science</a>
+<a href="#alevel">A Level</a>
+<a href="#games">Science Games</a>
+</nav>
+
+<section class="section" id="research">
+
+<h2>🔬 Science Blog</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🦷 Dentistry</h3>
+<p>Explore oral microbiology, dental materials, orthodontics and the science behind oral health.</p>
+</div>
+
+<div class="card">
+<h3>🧪 Biochemistry</h3>
+<p>Learn about enzymes, metabolism, proteins and the molecular science of life.</p>
+</div>
+
+<div class="card">
+<h3>🩺 Medicine</h3>
+<p>Discover medical science, disease mechanisms and human physiology.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="gcse">
+
+<h2>🎓 GCSE Science Hub</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🧬 GCSE Biology</h3>
+<p>Cells, infection, genetics, ecology and exam revision guides.</p>
+</div>
+
+<div class="card">
+<h3>⚗️ GCSE Chemistry</h3>
+<p>Atomic structure, bonding, reactions and required practicals.</p>
+</div>
+
+<div class="card">
+<h3>⚡ GCSE Physics</h3>
+<p>Energy, electricity, forces and space physics.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="alevel">
+
+<h2>🎓 A Level Science</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🧬 A Level Biology</h3>
+<p>Cell membranes, respiration, genetics, immunity and exam practice.</p>
+</div>
+
+<div class="card">
+<h3>⚗️ A Level Chemistry</h3>
+<p>Organic chemistry, mechanisms, thermodynamics and spectroscopy.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="games">
+
+<h2>🎮 Science Quiz Game</h2>
+
+<div class="game">
+
+<p id="question">What molecule carries genetic information?</p>
+
+<button onclick="answer('a')">ATP</button>
+<button onclick="answer('b')">DNA</button>
+<button onclick="answer('c')">Glucose</button>
+
+<p id="result"></p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Future Science Hub</p>
+<p>Making science simple and exciting</p>
+
+</footer>
+
+<script>
+
+function answer(choice){
+
+let result = document.getElementById("result")
+
+if(choice === "b"){
+result.innerHTML = "✅ Correct! DNA carries genetic information."
+result.style.color = "green"
+}
+else{
+result.innerHTML = "❌ Not quite. Try again!"
+result.style.color = "red"
+}
+
+}
+
+</script>
+
+</body>
+</html>
